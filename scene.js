@@ -5,6 +5,10 @@ const MAX_DPR = 1.5
 const MIN_QUALITY = 0.5
 const SLOW_FRAME = 1000 / 40
 const FOCAL = 2.4
+const NEAR = 1
+const FAR = 40
+const DEPTH_SCALE = (FAR + NEAR) / (NEAR - FAR)
+const DEPTH_SHIFT = 2 * FAR * NEAR / (NEAR - FAR)
 const NARROW = matchMedia('(max-width: 760px)')
 const STILL = matchMedia('(prefers-reduced-motion: reduce)')
 
@@ -76,7 +80,7 @@ void main() {
   center += vec3(normalize(away + 1e-4) * .12, .3) * push;
 
   vec3 v = center + view(c);
-  gl_Position = vec4(v.x * ${FOCAL} / aspect, v.y * ${FOCAL}, -1.02 * v.z - .2, -v.z);
+  gl_Position = vec4(v.x * ${FOCAL} / aspect, v.y * ${FOCAL}, ${DEPTH_SCALE} * v.z + ${DEPTH_SHIFT}, -v.z);
   gl_Position.xy += offset * gl_Position.w;
 
   vec3 lit = view(n);
