@@ -1,55 +1,86 @@
 <!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    <title>Xavier Spriet by loginx</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xavier Spriet</title>
+<meta name="description" content="Xavier Spriet is VP of Technology at Opreto, a custom software company in Windsor, Ontario.">
+<meta name="theme-color" content="#022d2c">
+<meta property="og:title" content="Xavier Spriet">
+<meta property="og:description" content="VP of Technology at Opreto. Software architecture, healthy teams and small tools.">
+<meta property="og:url" content="https://loginx.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='%23a5d7bc' d='M10 1l8 4.5-8 4.5-8-4.5z'/%3E%3Cpath fill='%2370c6aa' d='M2 5.5l8 4.5v9l-8-4.5z'/%3E%3Cpath fill='%2303564c' d='M18 5.5L10 10v9l8-4.5z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="scene.js"></script>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
 
-    <link rel="stylesheet" href="stylesheets/styles.css">
-    <link rel="stylesheet" href="stylesheets/pygment_trac.css">
-    <script src="javascripts/scale.fix.js"></script>
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-    <!--[if lt IE 9]>
-    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-  </head>
-  <body>
-    <div class="wrapper">
-      <header>
-        <h1 class="header">Xavier Spriet</h1>
-        <p class="header">Full Stack web developer</p>
+<nav>
+  <a href="#work">Work</a>
+  <a href="#ideas">Ideas</a>
+  <a href="#code">Code</a>
+  <a href="#contact">Contact</a>
+</nav>
 
+<main>
+  <section id="top">
+    <h1>Xavier Spriet</h1>
+    <p class="lead">I'm VP of Technology at <a href="https://www.opreto.com">Opreto</a>. I like big systems that come from small rules.</p>
+    <p class="note">The shape is a Menger sponge: cut a cube into 27, drop the core and the middle of each face, then repeat on every piece. Three rounds leave 8,000 cubes. Scroll and they get reorganized.</p>
+  </section>
 
+  <section id="work">
+    <h2>Software that has to work</h2>
+    <p>Opreto builds, modernizes and rescues mission-critical software. We started in Windsor, Ontario in 2020, and we work with teams in healthcare, manufacturing and education.</p>
+    <p>I've been developing software for two decades. Architecture is the part I enjoy most: finding the simple design inside a hard problem, then helping a team build it.</p>
+    <ul class="links">
+      <li><a href="https://www.opreto.com/services/robotics/">Robotics</a></li>
+      <li><a href="https://www.opreto.com/services/computer-vision-machine-learning/">Computer vision and machine learning</a></li>
+      <li><a href="https://www.opreto.com/services/cloud-development-operations/">Cloud and DevOps</a></li>
+      <li><a href="https://www.opreto.com/services/web-application-development/">Web</a></li>
+      <li><a href="https://www.opreto.com/services/mobile-application-development/">Mobile</a></li>
+      <li><a href="https://www.opreto.com/case_studies/">Case studies</a></li>
+    </ul>
+  </section>
 
-        <ul>
-          <li><a class="buttons github" href="https://github.com/loginx">GitHub Profile</a></li>
-        </ul>
+  <section id="ideas">
+    <h2>Opinions, with footnotes</h2>
+    <dl>
+      <dt><a href="https://www.opreto.com/blog/productivity-metrics/">Metrics are beacons, not scorecards</a></dt>
+      <dd>People change what they do when they know you're measuring. Use the number to start a conversation.</dd>
+      <dt><a href="https://www.opreto.com/blog/why-i-love-lightweight-architectural-decision-records/">Write down the why</a></dt>
+      <dd>A short decision record today saves someone from code archaeology later.</dd>
+      <dt><a href="https://www.opreto.com/blog/confluence-of-ux-and-dx-for-api-design/">An API is a user interface</a></dt>
+      <dd>Developers deserve the principle of least astonishment too.</dd>
+      <dt><a href="https://www.opreto.com/blog/rfc-compliant-email-address-validation/">Your email validation is wrong</a></dt>
+      <dd>My gym once told me that a plus sign made my address invalid. The RFCs disagree.</dd>
+    </dl>
+    <p><a href="https://www.opreto.com/blog/authors/xavier-spriet/">All my articles</a></p>
+  </section>
 
-      </header>
-      <section>
-        <h3>Bio.</h3>
+  <section id="code">
+    <h2>Small tools I made</h2>
+    <dl>
+      <dt><a href="https://github.com/loginx/scene-clipper">scene-clipper</a></dt>
+      <dd>Turns a line of dialogue from your own movies into a subtitled clip and a GIF.</dd>
+      <dt><a href="https://github.com/loginx/alfred-timein">alfred-timein</a></dt>
+      <dd>Tells you the time in any city, airport or postal code.</dd>
+      <dt><a href="https://github.com/loginx/alfred-nato">alfred-nato</a></dt>
+      <dd>Spells anything in the NATO phonetic alphabet.</dd>
+      <dt><a href="https://github.com/loginx/alfred-mixcase">alfred-mixcase</a></dt>
+      <dd>cOnVeRtS tExT lIkE tHiS. In Rust, naturally.</dd>
+    </dl>
+  </section>
 
-<p>I'm a software engineer located in <a href="http://en.wikipedia.org/wiki/Windsor,_Ontario">Windsor</a>, <a href="http://en.wikipedia.org/wiki/Ontario">Ontario</a>, <a href="http://en.wikipedia.org/wiki/Canada">Canada</a>.</p>
-
-<p>I have a Bachelor's Degree in Computer Science from the University of Windsor, and a Computer Networks Technologist Diploma from St. Clair College of Arts &amp; Science.</p>
-
-<h3>Expertise</h3>
-
-<p>I learn about new frameworks and I pick up on development techniques pretty quickly, so I'm not afraid of going out of my comfort zone. </p>
-
-<p>Right now, I spend most of my time writing web applications using a mix of <a href="http://www.ruby-lang.org/en/">Ruby</a> and <a href="http://coffeescript.org/">CoffeeScript</a>. A ruby-powered server application (usually running <a href="http://rubyonrails.org/">Ruby on Rails</a>) serves an API to a rich Javascript client application.</p>
-
-<p>The Javascript application is usually built using a framework such as <a href="http://backbonejs.org/">Backbone.js</a> or <a href="http://batmanjs.org/">Batman.js</a> to build the User Interface, persist data to the API, etc...</p>
-
-<h3>Contact Info</h3>
-
-<p>Feel free to use my Github profile to contact me: <a href="https://github.com/loginx" class="user-mention">@loginx</a></p>
-      </section>
-      <footer>
-        <p><small>Hosted on <a href="https://pages.github.com">GitHub Pages</a> using the Dinky theme</small></p>
-      </footer>
-    </div>
-    <!--[if !IE]><script>fixScale(document);</script><!--<![endif]-->
-		
-  </body>
+  <section id="contact">
+    <h2>Say hello</h2>
+    <p>Got a hard software problem? <a href="https://www.opreto.com/contact/">Talk to us at Opreto</a>. For anything else, find me on <a href="https://github.com/loginx">GitHub</a> or <a href="https://x.com/loginx">X</a>.</p>
+    <p>Away from the keyboard, I'm probably cooking for family and friends, or eating dessert.</p>
+  </section>
+</main>
+</body>
 </html>
